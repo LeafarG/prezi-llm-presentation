@@ -9,3 +9,6 @@ Thumbs.db
 
 # Node (not currently used, but defensive)
 node_modules/
+
+# Internal working notes: keep on disk, never publish
+MEMORY.md
